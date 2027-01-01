@@ -195,3 +195,6 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid 
 .site-foot { border-top: 3px solid var(--brand); }
 
 .site-foot .out{margin-top:.5rem}.site-foot .out a{color:var(--brand,inherit)}
+
+.site-head .nav{flex-wrap:wrap;align-items:center;row-gap:.4rem}
+.site-head .nav a.firm{white-space:nowrap}
