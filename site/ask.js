@@ -1,5 +1,4 @@
 (function(){
-// 접수 주소: 구글 Apps Script 웹 앱 주소(https://script.google.com/macros/s/.../exec)를 넣으면 실제로 전송된다. 비어 있으면 시안처럼 아무것도 보내지 않는다.
 var ENDPOINT='https://script.google.com/macros/s/AKfycbytgKBucYS6d76b84TjP-KLgUCFlyEFo0PEUgTT0Y9B9cFxs7K-YfsjvWPkk90WqcRXsQ/exec';
 var L=window.ASK_L||{};function tr(x){return L[x]||x;}
 var HL=document.documentElement.lang,LOC=HL==='zh-Hans'?'zh-CN':HL==='vi'?'vi-VN':'en-US',PRIV=HL==='zh-Hans'?'privacy-zh.html':HL==='vi'?'privacy-vi.html':'privacy.html';
